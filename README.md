@@ -30,7 +30,7 @@ FUTURE_UX_03/
 
 ### 1) Backend Setup
 ```bash
-cd /home/runner/work/FUTURE_UX_03/FUTURE_UX_03/backend
+cd backend
 npm install
 cp .env.example .env
 ```
@@ -53,7 +53,7 @@ npm run dev
 
 ### 2) Frontend Setup
 ```bash
-cd /home/runner/work/FUTURE_UX_03/FUTURE_UX_03/frontend
+cd frontend
 npm install
 npm run dev
 ```
